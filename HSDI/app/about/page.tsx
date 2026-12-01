@@ -11,7 +11,7 @@ export default function Page() {
           <h1 id="about-heading">The people you will see</h1>
           <span className="rule" aria-hidden="true"></span>
           <p className="about-lead">Dr James leads implant and oral surgery care. Dr Maria Sobierajska plans smile work. Dr Sherif Abbas Ali provides restorative dentistry and sedation.</p>
-          <video className="promo" controls preload="none" poster="/assets/hero.jpg">
+          <video className="promo" controls preload="none" poster="/assets/hero.webp">
             <source src="/assets/promo-1.mp4" type="video/mp4" />
           </video>
           <div className="clinicians">

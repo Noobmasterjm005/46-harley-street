@@ -15,7 +15,7 @@ export default function Page() {
             
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/smile-makeover.jpg" alt="A smile before treatment and the same smile after treatment" />
+          <img src="/assets/treatments/smile-makeover.webp" alt="A smile before treatment and the same smile after treatment" />
         </section>
         <section className="treat-glance" aria-label="At a glance"><div><span>Appointments</span><strong>One visit or several</strong></div></section>
         <section className="treat-cols">

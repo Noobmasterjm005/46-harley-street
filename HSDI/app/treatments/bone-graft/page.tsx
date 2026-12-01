@@ -15,7 +15,7 @@ export default function Page() {
             
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/bone-graft.png" alt="Illustration of a bone graft rebuilding thin jawbone for an implant" />
+          <img src="/assets/treatments/bone-graft.webp" alt="Illustration of a bone graft rebuilding thin jawbone for an implant" />
         </section>
         <section className="treat-glance" aria-label="At a glance"><div><span>Starting price</span><strong>From £1,500</strong></div><div><span>Anaesthesia</span><strong>Local anaesthetic. Sedation is available.</strong></div></section>
         <section className="treat-cols">

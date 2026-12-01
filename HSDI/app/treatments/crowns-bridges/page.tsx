@@ -15,7 +15,7 @@ export default function Page() {
             
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/crowns-bridges.png" alt="Diagram of a bridge seated on two implants" />
+          <img src="/assets/treatments/crowns-bridges.webp" alt="Diagram of a bridge seated on two implants" />
         </section>
         <section className="treat-glance" aria-label="At a glance"><div><span>Starting price</span><strong>From £1,000</strong></div></section>
         <section className="treat-cols">

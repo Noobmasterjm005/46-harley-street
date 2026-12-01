@@ -15,7 +15,7 @@ export default function Page() {
             <p>Dr James holds a postgraduate diploma in sedation and is accredited to teach sedation. IV sedation can use more than one medicine when that is appropriate.</p>
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/sedation.jpg" alt="Inhalation sedation during dental treatment" />
+          <img src="/assets/treatments/sedation.webp" alt="Inhalation sedation during dental treatment" />
         </section>
         <section className="treat-glance" aria-label="At a glance">
           <div><span>Starting price</span><strong>From £350 per hour</strong></div>

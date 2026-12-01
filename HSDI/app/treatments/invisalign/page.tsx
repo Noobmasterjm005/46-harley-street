@@ -15,7 +15,7 @@ export default function Page() {
             
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/invisalign.png" alt="A clear Invisalign aligner held between two fingers" />
+          <img src="/assets/treatments/invisalign.webp" alt="A clear Invisalign aligner held between two fingers" />
         </section>
         <section className="treat-glance" aria-label="At a glance"><div><span>Timeline</span><strong>Aligners every 1 to 2 weeks. Often 12 to 18 months.</strong></div><div><span>Appointments</span><strong>Review every 6 to 8 weeks</strong></div></section>
         <section className="treat-cols">

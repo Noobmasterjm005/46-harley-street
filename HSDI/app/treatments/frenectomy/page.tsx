@@ -15,7 +15,7 @@ export default function Page() {
             
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/frenectomy.jpg" alt="Illustration of a frenulum release under the tongue" />
+          <img src="/assets/treatments/frenectomy.webp" alt="Illustration of a frenulum release under the tongue" />
         </section>
         <section className="treat-glance" aria-label="At a glance"><div><span>Timeline</span><strong>Usually under 30 minutes. Most wounds settle in one to two weeks.</strong></div></section>
         <section className="treat-cols">

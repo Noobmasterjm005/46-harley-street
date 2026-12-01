@@ -15,7 +15,7 @@ export default function Page() {
             
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/guided-bone.png" alt="Three stages from missing bone to a graft and a dental implant" />
+          <img src="/assets/treatments/guided-bone.webp" alt="Three stages from missing bone to a graft and a dental implant" />
         </section>
         <section className="treat-glance" aria-label="At a glance"><div><span>Starting price</span><strong>From £400</strong></div><div><span>Timeline</span><strong>Months</strong></div><div><span>Anaesthesia</span><strong>Local anaesthetic. Sedation is available.</strong></div></section>
         <section className="treat-cols">

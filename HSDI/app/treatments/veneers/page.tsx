@@ -15,7 +15,7 @@ export default function Page() {
             <p>Porcelain veneers are the ones this clinic recommends. They are more stain-resistant than composite. A small amount of enamel is prepared first.</p>
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/veneers.jpg" alt="Shade tabs held beside a finished smile" />
+          <img src="/assets/treatments/veneers.webp" alt="Shade tabs held beside a finished smile" />
         </section>
         <section className="treat-glance" aria-label="At a glance">
           <div><span>Starting price</span><strong>£1,200</strong></div>

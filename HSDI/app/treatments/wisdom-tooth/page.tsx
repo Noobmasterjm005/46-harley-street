@@ -15,7 +15,7 @@ export default function Page() {
             
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/wisdom-tooth.png" alt="Diagram of an impacted wisdom tooth beside the molars" />
+          <img src="/assets/treatments/wisdom-tooth.webp" alt="Diagram of an impacted wisdom tooth beside the molars" />
         </section>
         <section className="treat-glance" aria-label="At a glance"><div><span>Starting price</span><strong>From £450</strong></div><div><span>Anaesthesia</span><strong>Local anaesthetic</strong></div></section>
         <section className="treat-cols">

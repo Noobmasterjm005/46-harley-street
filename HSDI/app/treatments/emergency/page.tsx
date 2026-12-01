@@ -15,7 +15,7 @@ export default function Page() {
             <p><a href="tel:+442045535441">02045 535441</a> for same-day care.</p>
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/emergency.jpg" alt="A clinician at 46 The Harley Street Implant Centre treating a patient" />
+          <img src="/assets/treatments/emergency.webp" alt="A clinician at 46 The Harley Street Implant Centre treating a patient" />
         </section>
         <section className="treat-glance" aria-label="At a glance"><div><span>Starting price</span><strong>£175</strong></div><div><span>Appointments</span><strong>Same-day care</strong></div></section>
         <section className="treat-cols">

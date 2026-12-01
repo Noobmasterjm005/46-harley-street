@@ -3,22 +3,22 @@ import EnquiryForm from "@/components/EnquiryForm";
 import { clinic } from "@/lib/clinic";
 
 const why = [
-  ["/assets/why/clinician.jpg", "Clinicians treating a patient in the surgery", "You meet the clinician", "The first visit is with Dr Anthony James. He examines your mouth and explains the options that may apply."],
-  ["/assets/why/clinic-a.jpg", "The entrance at 46 Harley Street", "The visit is at number 46", "Consultations and treatment take place at 46 Harley Street, London W1G 9PT."],
-  ["/assets/why/clinic-b.jpg", "A clinician reviewing a dental X-ray with a patient", "You leave with a plan", "You are given a written next step and time to decide. Suitability is agreed in the surgery, not from a form."],
+  ["/assets/why/clinician.webp", "Clinicians treating a patient in the surgery", "You meet the clinician", "The first visit is with Dr Anthony James. He examines your mouth and explains the options that may apply."],
+  ["/assets/why/clinic-a.webp", "The entrance at 46 Harley Street", "The visit is at number 46", "Consultations and treatment take place at 46 Harley Street, London W1G 9PT."],
+  ["/assets/why/clinic-b.webp", "A clinician reviewing a dental X-ray with a patient", "You leave with a plan", "You are given a written next step and time to decide. Suitability is agreed in the surgery, not from a form."],
 ];
 
 const treatments = [
   ["dental-implants", "/assets/treatments/dental-implants.jpg", "Dental implants", "A titanium root for a crown, bridge, or denture. Over 4,000 placed, with a 99.7% success rate.", "about dental implants"],
-  ["sedation", "/assets/treatments/sedation.jpg", "Sedation", "Dr James provides IV sedation, including more than one medicine when needed, and is accredited to teach it.", "about sedation"],
+  ["sedation", "/assets/treatments/sedation.webp", "Sedation", "Dr James provides IV sedation, including more than one medicine when needed, and is accredited to teach it.", "about sedation"],
   ["check-up", "/assets/treatments/check-up.png", "Dental check-up", "Examination, two X-rays, and a scale and polish. £95 for new patients.", "about the check-up"],
-  ["emergency", "/assets/treatments/emergency.jpg", "Emergency dentist", "Same-day care for pain, a broken tooth, a lost crown, or a broken denture.", "about emergency appointments"],
+  ["emergency", "/assets/treatments/emergency.webp", "Emergency dentist", "Same-day care for pain, a broken tooth, a lost crown, or a broken denture.", "about emergency appointments"],
 ];
 
 const reviews = [
-  ["/assets/reviews/review-1.jpg", "I needed an emergency appointment for an implant fitted at another practice. Dr James found a next-day visit and fixed the problem. The clinic felt modern and comforting, and he was kind throughout.", "https://maps.app.goo.gl/zmaBMbqnNPKSNSe16"],
-  ["/assets/reviews/review-2.jpg", "I had walked out of an extraction elsewhere because of an infection. Dr James arranged sedation. I flew the next day and woke up without pain.", "https://maps.app.goo.gl/n8W7XRsnU8YbeW3G8"],
-  ["/assets/reviews/review-3.jpg", "The consultation lasted more than an hour. The proposed treatment was explained clearly, and I felt comfortable and in safe hands.", "https://maps.app.goo.gl/qGhfBNLfWxXs19Vw6"],
+  ["/assets/reviews/review-1.webp", "I needed an emergency appointment for an implant fitted at another practice. Dr James found a next-day visit and fixed the problem. The clinic felt modern and comforting, and he was kind throughout.", "https://maps.app.goo.gl/zmaBMbqnNPKSNSe16"],
+  ["/assets/reviews/review-2.webp", "I had walked out of an extraction elsewhere because of an infection. Dr James arranged sedation. I flew the next day and woke up without pain.", "https://maps.app.goo.gl/n8W7XRsnU8YbeW3G8"],
+  ["/assets/reviews/review-3.webp", "The consultation lasted more than an hour. The proposed treatment was explained clearly, and I felt comfortable and in safe hands.", "https://maps.app.goo.gl/qGhfBNLfWxXs19Vw6"],
 ];
 
 const results = [
@@ -47,10 +47,11 @@ export default function Home() {
           loop
           playsInline
           preload="auto"
-          poster="/assets/hero.jpg"
+          poster="/assets/hero-poster.jpg"
           aria-hidden="true"
         >
-          <source src="/assets/hero.webm" type="video/webm" />
+          <source src="/assets/hero-1280.webm" type="video/webm" />
+          <source src="/assets/hero-1280.mp4" type="video/mp4" />
         </video>
         <div className="hero-copy">
           <h1>Dental implants on Harley Street</h1>
@@ -103,7 +104,7 @@ export default function Home() {
             <p className="treat-label">Treatments</p>
             <h2 id="home-treat-heading">From one tooth to a full arch</h2>
           </div>
-          <Link className="learn" href="/treatment">View all treatments →</Link>
+          <Link className="learn" href="/treatment">View all treatments</Link>
         </div>
         <div className="treat-cards">
           {treatments.map(([slug, src, title, text, sr]) => (
@@ -113,7 +114,7 @@ export default function Home() {
                 <h3>{title}</h3>
                 <p>{text}</p>
                 <Link className="learn" href={`/treatments/${slug}`}>
-                  Learn more<span className="visually-hidden"> {sr}</span> →
+                  Learn more<span className="visually-hidden"> {sr}</span>
                 </Link>
               </div>
             </article>

@@ -24,13 +24,13 @@ export default function SiteHeader() {
     return () => items.forEach((i) => i.removeEventListener("toggle", onToggle));
   }, [pathname]);
 
-  const isCurrent = (href: string) =>
+  const isCurrent =(href: string) =>
     href === "/" ? pathname === "/" : !href.includes("#") && pathname.startsWith(href);
 
   return (
     <header className="site-header">
       <Link className="logo" href="/" aria-label={`${clinic.name}, home`}>
-        <img src="/assets/logo.png" alt="" />
+        <img src="/assets/logo-gold.png" alt="" />
       </Link>
       <button
         className="nav-toggle"
@@ -53,7 +53,7 @@ export default function SiteHeader() {
           <a href={clinic.phoneHref}>{clinic.phoneDisplay}</a>
         </p>
       </nav>
-      <Link className="btn" href="/#enquire">Book a consultation</Link>
+      <Link className="btn btn-sm" href="/#enquire">Book a consultation</Link>
     </header>
   );
 }

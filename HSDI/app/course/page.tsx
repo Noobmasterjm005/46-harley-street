@@ -74,7 +74,7 @@ export default function Page() {
           </div>
           <p>On completion, delegates will be awarded 120 verifiable CPD hours. The course also aims to help prepare delegates who wish to sit the MImpDent RCS (Ed) examination.</p>
           </div>
-          <img className="course-shot" src="/assets/course/group.png" alt="Course delegates and mentors together in the clinic" />
+          <img className="course-shot" src="/assets/course/group.webp" alt="Course delegates and mentors together in the clinic" />
         </section>
     
         <section className="treat-cols" aria-labelledby="lead-heading">
@@ -86,7 +86,7 @@ export default function Page() {
             <p>Dr Anthony James qualified from King’s College London in 2011. He worked in Oral and Maxillofacial Surgery, progressing from Junior Doctor to Specialty Doctor, and held the position of Clinical Lecturer in Oral Surgery at the University of Bristol.</p>
             <p>He has completed a postgraduate diploma in dental implantology and mentors dentists who are developing their implant work. He is also an examiner for the Faculty of Dental Surgery at the Royal College of Surgeons of England.</p>
           </div>
-          <img className="course-cert" src="/assets/course/mentor.png" alt="Anthony James, Implant Mentor Register Full, College of General Dentistry, period ending 26 June 2025" />
+          <img className="course-cert" src="/assets/course/mentor.webp" alt="Anthony James, Implant Mentor Register Full, College of General Dentistry, period ending 26 June 2025" />
         </section>
     
         <section className="section faq" aria-labelledby="details-heading">

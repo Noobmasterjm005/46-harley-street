@@ -15,7 +15,7 @@ export default function Page() {
             
             <p><a className="btn" href="tel:+442045535441">Book a consultation</a></p>
           </div>
-          <img src="/assets/treatments/composite-bonding.jpg" alt="A smile before composite bonding and the same smile after bonding" />
+          <img src="/assets/treatments/composite-bonding.webp" alt="A smile before composite bonding and the same smile after bonding" />
         </section>
         <section className="treat-glance" aria-label="At a glance"><div><span>Starting price</span><strong>£350 per tooth</strong></div><div><span>Appointments</span><strong>Often one visit</strong></div></section>
         <section className="treat-cols">
